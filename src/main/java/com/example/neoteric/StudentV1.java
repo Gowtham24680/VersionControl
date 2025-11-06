@@ -1,5 +1,6 @@
 package com.example.neoteric;
 public class StudentV1 {
+
     private int id;
     private String firstName;
     private String lastName;
@@ -8,7 +9,7 @@ public class StudentV1 {
 
     public StudentV1() {}
 
-    public StudentV1(int id, String firstName, String lastName, String email, String course) {
+    public StudentV1 (int id, String firstName, String lastName, String email, String course) {
         this.id = id;
         this.firstName = firstName;
         this.lastName = lastName;
